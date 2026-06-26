@@ -2,6 +2,8 @@
 
 A premium, interactive browser fingerprinting and telemetry analyzer. It generates a unique cryptographic device identifier by probing various hardware and software characteristics of your browser environment.
 
+🔗 **Live Demo:** [https://fingerprint-id-omega.vercel.app](https://fingerprint-id-omega.vercel.app)
+
 This project is built using **React**, **TypeScript**, **Vite**, and custom premium CSS. It features a responsive terminal-inspired cybersecurity dashboard style with smooth micro-animations.
 
 ---
